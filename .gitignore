@@ -1,0 +1,25 @@
+# Binary
+blog-api
+
+# Database
+*.db
+
+# Logs
+logs/
+*.log
+
+# Go specific
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories
+vendor/
